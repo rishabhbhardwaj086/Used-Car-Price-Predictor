@@ -1,7 +1,1 @@
-streamlit
-pandas
-numpy
-scikit-learn
-joblib
-matplotlib
-seaborn
+dnspython>=2.4
